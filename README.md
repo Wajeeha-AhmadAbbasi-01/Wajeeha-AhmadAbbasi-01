@@ -58,7 +58,7 @@ complex challenges into dependable, user-friendly software that delivers real-wo
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Wajeeha-AhmadAbbasi-01&bg_color=00000000&color=d29922&line=d29922&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Wajeeha-AhmadAbbasi-01&bg_color=00000000&color=d29922&line=d29922&point=c9d1d9&area=true&hide_border=true"/>
 </p>
 
 ### 💭 Dev Quote
